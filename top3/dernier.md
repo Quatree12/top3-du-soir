@@ -1,16 +1,16 @@
-Ce soir — 01/12/2026
+Ce soir — 02/12/2026
 
-1. Le Hobbit : la bataille des cinq armées — TFX, 21:10, 2 h 25.  Note 6.1
-   Pourquoi : attention, ça finit à 23:35, tu aimes les films, format facile à suivre.
+1. 9-1-1 — Système D — 6ter, 19:00, 1 h.  Note 5.1
+   Pourquoi : attention, ça finit à 20:00, tu aimes les séries.
 
-2. Un sourire en plus : vivre avec la trisomie 21 — TMC, 21:25, 1 h 55.  Note 5.2
-   Pourquoi : attention, ça finit à 23:20, tu aimes les documentaires, format facile à suivre.
+2. Beverly Hills — Tout ce qu'on fait par amour — TF1 Séries Films, 19:00, 1 h.  Note 5.1
+   Pourquoi : attention, ça finit à 20:00, tu aimes les séries.
 
-3. Légion étrangère : un mois au coeur de l'enfer vert — W9, 21:25, 1 h 05.  Note 5.2
-   Pourquoi : attention, ça finit à 22:30, tu aimes les documentaires, format facile à suivre.
+3. Demain nous appartient — TF1, 19:10, 0 h 45.  Note 5.1
+   Pourquoi : attention, ça finit à 19:55, tu aimes les séries.
 
-Juste derrière : Légion étrangère : un mois au coeur de l'enfer vert (W9, 5.2) · Légion étrangère : un mois au coeur de l'enfer vert (W9, 5.2)
+Juste derrière : 9-1-1 — Choisis ton poison (6ter, 5.1) · Plus belle la vie, encore plus belle (TF1 Séries Films, 5.1)
 
-Écartés avant classement : 37 programme(s). La liste est dans le log.
+Écartés avant classement : 33 programme(s). La liste est dans le log.
 
 Réponds « 1 », « 2 », « 3 » ou « aucun » pour affiner les prochains classements.
