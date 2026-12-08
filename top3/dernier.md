@@ -1,16 +1,16 @@
-Ce soir — 05/12/2026
+Ce soir — 08/12/2026
 
-1. Un Noël en Ecosse — 6ter, 19:10, 2 h.  Note 6.1
-   Pourquoi : attention, ça finit à 21:10, tu aimes les films, format facile à suivre.
+1. Space Jam : nouvelle ère — TFX, 21:10, 2 h 05.  Note 6.1
+   Pourquoi : attention, ça finit à 23:15, tu aimes les films, format facile à suivre.
 
-2. Mamans Noël — TMC, 19:35, 1 h 34.  Note 6.1
-   Pourquoi : attention, ça finit à 21:09, tu aimes les films, format facile à suivre.
+2. C'est demain ! Grande bouffe, grand gaspillage — TMC, 21:25, 1 h 50.  Note 5.2
+   Pourquoi : attention, ça finit à 23:15, tu aimes les documentaires, format facile à suivre.
 
-3. Le courrier de Noël — 6ter, 21:10, 1 h 40.  Note 6.1
-   Pourquoi : attention, ça finit à 22:50, tu aimes les films, format facile à suivre.
+3. C'est pour demain — Comment se nourrir sans détruire la planète — TMC, 23:15, 1 h 47.  Note 5.2
+   Pourquoi : attention, ça finit à 01:02, tu aimes les documentaires, format facile à suivre.
 
-Juste derrière : Les souliers de Noëlle (6ter, 6.1) · Hawaii 5-0 — He ke'u na ka 'alae a Hina (6ter, 5.1)
+Juste derrière : New York Unité Spéciale — Dans l'ombre du père (TF1, 5.1) · Bones — Dans la peau de l'ours (6ter, 5.1)
 
-Écartés avant classement : 28 programme(s). La liste est dans le log.
+Écartés avant classement : 33 programme(s). La liste est dans le log.
 
 Réponds « 1 », « 2 », « 3 » ou « aucun » pour affiner les prochains classements.
